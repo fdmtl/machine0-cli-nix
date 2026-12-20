@@ -12,8 +12,8 @@
         pkgs = nixpkgs.legacyPackages.${system};
 
         # --- pin (updated by ./update.sh) ---
-        version = "1.0.222";
-        hash = "sha256-3hTbTvpH5A2tHbXW4mQvxNMFsMhlFQm3BGRwylkF3U0=";
+        version = "1.0.224";
+        hash = "sha256-xEeB9Aer/cSpEpOKc69yUj1+kHVkBavI6a8RG+dzpaM=";
         # -------------------------------------
 
         # The published tarball is a self-contained bundle: no runtime
